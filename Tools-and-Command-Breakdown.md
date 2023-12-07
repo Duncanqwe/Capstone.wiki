@@ -1,10 +1,8 @@
 ## x86_64
 
-Template: x86_64-w64-mingw32-g++ -shared --static [source_file].cpp -o [output_file].dll -fpermissive
+Template: `x86_64-w64-mingw32-g++ -shared --static [source_file].cpp -o [output_file].dll -fpermissive`
 
-Ex: x86_64-w64-mingw32-g++ -shared --static new.loader.cpp -o new.loader.dll -fpermissive
-
-`x86_64-w64-mingw32-g++ -shared --static new.loader.cpp -o new.loader.dll -fpermissive`
+Example: `x86_64-w64-mingw32-g++ -shared --static new.loader.cpp -o new.loader.dll -fpermissive`
 
 * **x86_64-w64-mingw32-g++:** This specifies the compiler being used. As mentioned earlier, this is the GCC (GNU Compiler Collection) C++ compiler for cross-compiling applications for 64-bit Windows systems, using the MinGW-w64 toolchain.
 
