@@ -1,4 +1,4 @@
-## x86_64
+# x86_64
 
 Template: x86_64-w64-mingw32-g++ -shared --static [source_file].cpp -o [output_file].dll -fpermissive
 
