@@ -1,4 +1,4 @@
-# x86_64
+## x86_64
 
 Template: x86_64-w64-mingw32-g++ -shared --static [source_file].cpp -o [output_file].dll -fpermissive
 
@@ -25,3 +25,5 @@ Ex: x86_64-w64-mingw32-g++ -shared --static new.loader.cpp -o new.loader.dll -fp
 * **-o new.loader.dll:** The -o option specifies the output file's name. In this case, the compiled output will be named "new.loader.dll", which will be a DLL file due to the -shared option mentioned earlier.
 
 * **-fpermissive:** This flag tells the compiler to be more permissive about non-standard C++ code. This can be useful for compiling legacy code or code that doesn't strictly adhere to the C++ standards.
+
+## Dll stuff thing
