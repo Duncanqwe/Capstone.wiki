@@ -1,6 +1,6 @@
 ## x86_64
 
-Template: `x86_64-w64-mingw32-g++ -shared --static [source_file].cpp -o [output_file].dll -fpermissive`
+Template: `x86_64-w64-mingw32-g++ -shared --static <source_file.cpp> -o <output_file.dll> -fpermissive`
 
 Example: `x86_64-w64-mingw32-g++ -shared --static new.loader.cpp -o new.loader.dll -fpermissive`
 
