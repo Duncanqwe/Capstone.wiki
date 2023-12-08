@@ -51,7 +51,12 @@ then to execute the file run
 rundll32.exe <filename.dll>, DllRegisterServer
 ```
 
+The dll will now run without setting off windows defender
 
-
-dll runs without setting off defender
 ![image](https://github.com/Duncanqwe/Capstone/assets/70866959/06c43518-32ea-43dc-82d6-751154c66e42)
+
+> Windows POV
+
+![image](https://github.com/Duncanqwe/Capstone/assets/70866959/cafde625-8a43-4b19-991d-9e3b003fb79b)
+
+> Kali/Havoc POV
