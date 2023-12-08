@@ -51,9 +51,9 @@ then to execute the file run
 rundll32.exe <filename.dll>, DllRegisterServer
 ```
 
-The dll will now run without setting off windows defender
+If the dll is executed successfully you will see this:
 
-![image](https://github.com/Duncanqwe/Capstone/assets/70866959/06c43518-32ea-43dc-82d6-751154c66e42)
+![image](https://github.com/Duncanqwe/Capstone/assets/70866959/bbeb6ee9-616e-4591-aef9-ec430f07dfd4)
 
 > Windows POV
 
