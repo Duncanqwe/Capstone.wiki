@@ -77,3 +77,8 @@ If it is an exe file
 ```
 powershell .\<exe file>
 ```
+
+If it is an exe file
+```
+powershell rundll32.exe <filename.dll>, DllRegisterServer
+```
