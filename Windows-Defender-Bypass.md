@@ -13,13 +13,14 @@ after you save the file run:
 ```
 pip install pycryptodome
 ```
+
+> **PyCryptoDome:** Is a secure cryptographic library for Python that is suitable for a wide range of cryptographic needs
+
 ```
 python aes.py ~/Downloads/scripts/testshelldemon.x64.bin
 ```
 
-> **PyCryptoDome:** Is a secure cryptographic library for Python that is suitable for a wide range of cryptographic needs
-
-* > Hint: run just python `filename.py` to see usage 
+> Hint: run just python `filename.py` to see usage 
 
 ### Cross Compile with x86_64
 
