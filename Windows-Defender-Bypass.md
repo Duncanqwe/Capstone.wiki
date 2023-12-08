@@ -3,6 +3,24 @@
 Generate a new payload, only changes are format should be `Windows Shellcode`
 ![image](https://github.com/Duncanqwe/Capstone/assets/70866959/a34034af-edf9-40d9-9ff3-1174279303dc)
 
+### Hide Shellcode
+
+[This](https://github.com/Duncanqwe/Capstone/blob/efaae028e8c3762bb94a25826ae160abe4012a36/aes.py) edited AES script allows you to hide the demon's shellcode [(original)](https://github.com/TheD1rkMtr/Shellcode-Hide/blob/main/3%20-%20Encrypting/1%20-%20AES/AES_cryptor.py)
+
+Copy the code into a `.py` file, in this example I use `aes.py`
+
+after you save the file run:
+```
+pip install pycryptodome
+```
+```
+python aes.py ~/Downloads/scripts/testshelldemon.x64.bin
+```
+
+> PyCryptoDome: Is a secure cryptographic library for Python that is suitable for a wide range of cryptographic needs
+
+> Hint: run just python `filename.py` to see usage 
+
 ### Cross Compile with x86_64
 
 Use [this](https://github.com/Duncanqwe/Capstone/blob/efaae028e8c3762bb94a25826ae160abe4012a36/new.loader.cpp) edited Meterpreter Reverse Shell [(original)](https://github.com/gemini-security/Bypass-Windows-Defender-with-CPP-.DLL-Payload-File---Meterpreter-Reverse-Shell/blob/main/template.cpp)
@@ -18,20 +36,7 @@ x86_64-w64-mingw32-g++ -shared --static new.loader.cpp -o new.loader.dll -fpermi
 
 ![image](https://github.com/Duncanqwe/Capstone/assets/70866959/6a18bd71-a895-4608-a2b2-8a3bd6a1223c)
 
-### Hide Shellcode
-
-[This](https://github.com/Duncanqwe/Capstone/blob/efaae028e8c3762bb94a25826ae160abe4012a36/aes.py) edited AES script allows you to hide the demon's shellcode [(original)](https://github.com/TheD1rkMtr/Shellcode-Hide/blob/main/3%20-%20Encrypting/1%20-%20AES/AES_cryptor.py)
-
-Copy the code into a `.py` file, in this example I use `aes.py`
-
-after you save the file run:
-```
-pip install pycryptodome
-```
-```
-python aes.py
-```
-
+### Move the 
 
 
 dll runs without setting off defender
