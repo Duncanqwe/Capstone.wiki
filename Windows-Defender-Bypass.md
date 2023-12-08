@@ -57,6 +57,6 @@ The dll will now run without setting off windows defender
 
 > Windows POV
 
-![image](https://github.com/Duncanqwe/Capstone/assets/70866959/cafde625-8a43-4b19-991d-9e3b003fb79b)
+![image](https://github.com/Duncanqwe/Capstone/assets/70866959/9976215a-aebb-4219-985b-f103e5398001)
 
 > Kali/Havoc POV
