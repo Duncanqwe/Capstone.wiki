@@ -11,8 +11,9 @@ Use [this](https://github.com/Duncanqwe/Capstone/blob/efaae028e8c3762bb94a25826a
 Copy the code into a `.cpp` file, in this example I use `new.loader.cpp`
 
 Next use the following [x86_64](https://github.com/Duncanqwe/Capstone/wiki/Tools-and-Command-Breakdown#x86_64) command to cross compile the reverse shell 
-
-`x86_64-w64-mingw32-g++ -shared --static new.loader.cpp -o new.loader.dll -fpermissive`
+```
+x86_64-w64-mingw32-g++ -shared --static new.loader.cpp -o new.loader.dll -fpermissive
+```
 >** Hint:** if this code does run the first time try running just `x86_64`
 ![image](https://github.com/Duncanqwe/Capstone/assets/70866959/6a18bd71-a895-4608-a2b2-8a3bd6a1223c)
 
