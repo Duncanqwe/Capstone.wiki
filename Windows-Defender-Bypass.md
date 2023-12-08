@@ -15,6 +15,7 @@ Next use the following [x86_64](https://github.com/Duncanqwe/Capstone/wiki/Tools
 x86_64-w64-mingw32-g++ -shared --static new.loader.cpp -o new.loader.dll -fpermissive
 ```
 >** Hint:** if this code does run the first time try running just `x86_64`
+
 ![image](https://github.com/Duncanqwe/Capstone/assets/70866959/6a18bd71-a895-4608-a2b2-8a3bd6a1223c)
 
 ### Hide Shellcode
@@ -24,9 +25,12 @@ x86_64-w64-mingw32-g++ -shared --static new.loader.cpp -o new.loader.dll -fpermi
 Copy the code into a `.py` file, in this example I use `aes.py`
 
 after you save the file run:
-`pip install pycryptodome`
-
-`python aes.py`
+```
+pip install pycryptodome
+```
+```
+python aes.py
+```
 
 
 
