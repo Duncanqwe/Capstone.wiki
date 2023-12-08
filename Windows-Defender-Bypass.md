@@ -8,14 +8,26 @@ Generate a new payload, only changes are format should be `Windows Shellcode`
 Use [this](https://github.com/Duncanqwe/Capstone/blob/efaae028e8c3762bb94a25826ae160abe4012a36/new.loader.cpp) edited Meterpreter Reverse Shell [(original)](https://github.com/gemini-security/Bypass-Windows-Defender-with-CPP-.DLL-Payload-File---Meterpreter-Reverse-Shell/blob/main/template.cpp)
 > **Meterpreter:** This is a type of payload within the Metasploit framework. Meterpreter stands for 'Meta-Interpreter' and is an advanced, dynamically extensible payload. It operates entirely in memory and provides extensive control over an exploited target machine, allowing for advanced functions such as uploading/downloading files, capturing screenshots, and controlling the system's webcam and microphone.
 
+Copy the code into a `.cpp` file, in this example I use `new.loader.cpp`
+
 Next use the following [x86_64](https://github.com/Duncanqwe/Capstone/wiki/Tools-and-Command-Breakdown#x86_64) command to cross compile the reverse shell 
 
 `x86_64-w64-mingw32-g++ -shared --static new.loader.cpp -o new.loader.dll -fpermissive`
-
+>** Hint:** if this code does run the first time try running just `x86_64`
+![image](https://github.com/Duncanqwe/Capstone/assets/70866959/6a18bd71-a895-4608-a2b2-8a3bd6a1223c)
 
 ### Hide Shellcode
 
-The AES script allows you to hide the shell code of the demon payload
+[This](https://github.com/Duncanqwe/Capstone/blob/efaae028e8c3762bb94a25826ae160abe4012a36/aes.py) edited AES script allows you to hide the demon's shellcode [(original)](https://github.com/TheD1rkMtr/Shellcode-Hide/blob/main/3%20-%20Encrypting/1%20-%20AES/AES_cryptor.py)
+
+Copy the code into a `.py` file, in this example I use `aes.py`
+
+after you save the file run:
+`pip install pycryptodome`
+
+`python aes.py`
+
+
 
 dll runs without setting off defender
 ![image](https://github.com/Duncanqwe/Capstone/assets/70866959/06c43518-32ea-43dc-82d6-751154c66e42)
