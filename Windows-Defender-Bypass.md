@@ -57,6 +57,6 @@ If the dll is executed successfully you will see this:
 
 > Windows POV
 
-![image](https://github.com/Duncanqwe/Capstone/assets/70866959/b134b620-2e42-41ad-9c2f-a7b6478cfb25)
+![image](https://github.com/Duncanqwe/Capstone/assets/70866959/967f318f-731a-42c8-8d70-3f45a2174305)
 
 > Kali/Havoc POV
