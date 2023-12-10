@@ -82,3 +82,5 @@ If it is an exe file
 ```
 powershell rundll32.exe <filename.dll>, DllRegisterServer
 ```
+
+## References taken from [this](https://www.youtube.com/watch?v=DXJNWiZJGko&t=682s) but added onto since it didn't achieve everything I was looking for
